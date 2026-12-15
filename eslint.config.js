@@ -1,6 +1,9 @@
 import pluginVue from 'eslint-plugin-vue';
 import pluginCypress from 'eslint-plugin-cypress/flat';
-import { defineConfigWithVueTs, vueTsConfigs } from '@vue/eslint-config-typescript';
+import {
+  defineConfigWithVueTs,
+  vueTsConfigs
+} from '@vue/eslint-config-typescript';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 import globals from 'globals';
 
